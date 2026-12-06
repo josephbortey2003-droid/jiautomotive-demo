@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>J&amp;I Automotive · Auto Repair in Pasadena, TX</title>
+<meta name="description" content="Family-owned auto repair at 1017 Queens Rd, Pasadena TX. Oil changes, state inspections, brakes, A/C, suspension. Se habla español.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;700;800&family=Public+Sans:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1f49c8;--blue2:#163a9e;--ink:#0b0f1a;--steel:#20252f;--block:#d7dadf;--chrome:#c9ced6;--red:#c8102e;--paper:#f6f4ee;--line:#b9c6e8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.55 'Public Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.disp{font-family:'Saira Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+/* concrete block wall like the shop */
+.blocks{background-color:var(--block);background-image:linear-gradient(#c3c7cd 2px,transparent 2px),linear-gradient(90deg,#c3c7cd 2px,transparent 2px),linear-gradient(90deg,#c3c7cd 2px,transparent 2px);background-size:100% 46px,92px 92px,92px 92px;background-position:0 0,0 0,46px 46px}
+.blocks{background-image:linear-gradient(#c3c7cd 2px,transparent 2px),repeating-linear-gradient(90deg,transparent 0 90px,#c3c7cd 90px 92px)}
+/* top stripe */
+.stripe{position:sticky;top:0;z-index:40;background:var(--blue);color:#fff;border-bottom:4px solid var(--blue2);box-shadow:0 2px 0 #0003}
+.stripe .wrap{display:flex;align-items:center;gap:14px;height:62px}
+.badge{width:50px;height:50px;border-radius:50%;background:#000;flex:none;box-shadow:0 0 0 2px #fff4}
+.brand{font:800 26px/1 'Saira Condensed';letter-spacing:.02em;text-decoration:none}
+.brand small{display:block;font:600 11px/1.2 'Public Sans';letter-spacing:.14em;opacity:.8}
+.sp{flex:1}
+.lang{display:flex;border:2px solid #fff8;border-radius:30px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;padding:5px 12px;font:700 13px 'Public Sans';letter-spacing:.06em}
+.lang button[aria-pressed=true]{background:#fff;color:var(--blue)}
+.st-call{font:700 15px 'Public Sans';text-decoration:none;white-space:nowrap}
+.st-call b{font-family:'Saira Condensed';font-size:22px;font-weight:700;margin-left:4px}
+.burger{all:unset;display:none;cursor:pointer;font-size:26px;line-height:1;padding:6px 8px;border:2px solid #fff8;border-radius:8px}
+.drawer{position:fixed;inset:66px 0 auto 0;z-index:39;background:var(--ink);color:#fff;padding:10px 22px 22px;transform:translateY(-130%);transition:transform .3s;box-shadow:0 20px 40px #0006}
+.drawer.open{transform:none}
+.drawer a{display:block;padding:14px 0;border-bottom:1px solid #fff2;font:700 24px 'Saira Condensed';text-transform:uppercase;text-decoration:none}
+/* hero */
+.hero{position:relative;padding:54px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(48px,7.2vw,96px);margin:0 0 6px;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero .flag{display:flex;gap:6px;align-items:center;font:700 13px 'Public Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--blue2);margin-bottom:14px}
+.hero .flag i{width:26px;height:4px;background:var(--red)}
+.hero .flag i+i{background:var(--blue)}
+.lead{font-size:19px;max-width:520px;margin:14px 0 24px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border-radius:6px;font:700 17px 'Public Sans';text-decoration:none;border:2px solid var(--ink)}
+.btn.pri{background:var(--blue);color:#fff;border-color:var(--blue)}
+.btn.sec{background:#fff}
+.under{margin:18px 0 34px;font-size:14px;color:#374151}
+.under b{color:var(--ink)}
+/* garage door */
+.bay{position:relative;border:14px solid var(--blue);border-bottom:0;border-radius:4px 4px 0 0;background:#111;aspect-ratio:4/4.1;overflow:hidden;box-shadow:inset 0 0 0 3px #0004}
+.bay::before{content:"J&I AUTOMOTIVE  ·  BAY 1";position:absolute;top:-14px;left:0;right:0;height:14px;font:800 11px/14px 'Saira Condensed';letter-spacing:.3em;color:#fff;text-align:center;z-index:3}
+.bay img{width:100%;height:100%;object-fit:cover}
+.door{position:absolute;inset:0;z-index:2;background:repeating-linear-gradient(#e8ebef 0 30px,#b8bec7 30px 33px,#f4f5f7 33px 36px);animation:roll 1.6s 1s cubic-bezier(.6,0,.2,1) forwards;box-shadow:0 6px 10px #0005}
+.door::after{content:"";position:absolute;left:50%;bottom:16px;width:70px;height:10px;margin-left:-35px;background:#8b929c;border-radius:3px}
+@keyframes roll{to{transform:translateY(-91%)}}
+@media (prefers-reduced-motion:reduce){.door{animation:none;transform:translateY(-91%)}}
+.tag{position:absolute;right:14px;bottom:14px;z-index:3;background:#fff;color:var(--ink);padding:8px 12px;border-radius:4px;font:600 13px 'Public Sans';box-shadow:0 4px 14px #0004}
+.tag b{color:var(--blue)}
+/* bay labels nav */
+.labels{background:var(--steel);color:#fff}
+.labels .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.labels a{display:flex;gap:14px;align-items:center;padding:16px 18px;text-decoration:none;border-left:1px solid #fff2}
+.labels a:last-child{border-right:1px solid #fff2}
+.labels a:hover{background:#ffffff0d}
+.labels span{font:800 34px/1 'Saira Condensed';color:var(--chrome)}
+.labels strong{font:700 20px/1.1 'Saira Condensed';text-transform:uppercase;letter-spacing:.03em}
+.labels small{display:block;font:500 12px 'Public Sans';opacity:.7;text-transform:none;letter-spacing:0}
+section{scroll-margin-top:70px}
+.kicker{font:700 13px 'Public Sans';letter-spacing:.18em;text-transform:uppercase;color:var(--blue)}
+h2.disp{font-size:clamp(38px,5vw,62px);margin:6px 0 10px}
+/* deals = repair-order tickets on dark */
+.deals{background:var(--ink);color:#fff;padding:70px 0 80px;background-image:radial-gradient(#ffffff0c 1.5px,transparent 1.6px);background-size:14px 14px}
+.deals .kicker{color:#8fb0ff}
+.deals .sub{color:#c9cfdb;max-width:620px}
+.tix{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:auto auto;gap:22px;margin-top:30px}
+.tk{position:relative;background:#fff;color:var(--ink);border-radius:8px;padding:26px 26px 22px;overflow:hidden}
+.tk::before{content:"";position:absolute;left:0;right:0;top:64px;border-top:2px dashed #c8ccd4}
+.tk .no{font:600 12px 'Public Sans';letter-spacing:.14em;color:#6b7280;text-transform:uppercase;height:38px}
+.tk .no b{color:var(--red)}
+.tk .price{font:800 clamp(56px,7vw,92px)/.9 'Saira Condensed';color:var(--blue);margin:16px 0 4px}
+.tk .price sup{font-size:.4em;vertical-align:.9em}
+.tk h3{font:800 28px/1.05 'Saira Condensed';text-transform:uppercase;margin:6px 0 4px}
+.tk p{margin:6px 0;font-size:15px;color:#374151}
+.tk .es{font-style:italic;color:var(--blue2)}
+.tk .fine{font-size:12.5px;color:#6b7280;border-top:1px solid #e5e7eb;padding-top:10px;margin-top:14px}
+.tk.big{grid-row:1/3;background:linear-gradient(#fff 0 62%,#eef2fb 62%)}
+.tk.big .price{font-size:clamp(84px,11vw,150px)}
+.tk.big img{position:absolute;right:-30px;bottom:-30px;width:46%;border-radius:50%;border:8px solid #fff;box-shadow:0 10px 30px #0003}
+.tk.big .body{max-width:56%}
+.chip{display:inline-block;background:var(--blue);color:#fff;font:700 12px 'Public Sans';letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:3px}
+.fin{margin-top:22px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;color:#c9cfdb;font-size:15px}
+.fin b{color:#fff}
+/* symptom picker on tire tread */
+.diag{padding:74px 0 80px;background:#eef1f5;background-image:repeating-linear-gradient(115deg,#0000 0 26px,#dfe3ea 26px 34px,#0000 34px 60px),repeating-linear-gradient(65deg,#0000 0 26px,#e4e8ee 26px 34px,#0000 34px 60px)}
+.diag .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start;margin-top:26px}
+.syms{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sym{all:unset;cursor:pointer;background:#fff;border:2px solid #cfd5de;border-radius:8px;padding:14px 14px;font:700 16px/1.2 'Public Sans';display:flex;gap:10px;align-items:center}
+.sym i{font-style:normal;font-size:22px}
+.sym[aria-pressed=true]{border-color:var(--blue);background:var(--blue);color:#fff}
+.sym:focus-visible{outline:3px solid var(--red)}
+.card{background:#fff;border-radius:10px;border-top:8px solid var(--blue);padding:24px 26px;box-shadow:0 14px 40px #0b0f1a1f;min-height:340px}
+.card h3{font:800 32px/1 'Saira Condensed';text-transform:uppercase;margin:0 0 10px}
+.card ul{margin:8px 0 14px;padding-left:20px}
+.card .deal{background:#eef2fb;border-left:4px solid var(--blue);padding:10px 12px;font-size:15px;margin-bottom:14px}
+.card label{display:block;font:600 14px 'Public Sans';margin:12px 0 6px}
+.card input{width:100%;font:500 17px 'Public Sans';padding:12px;border:2px solid #cfd5de;border-radius:6px}
+.card .send{margin-top:14px;width:100%;justify-content:center}
+.card .empty{color:#6b7280;font-size:18px;display:grid;place-items:center;min-height:280px;text-align:center}
+/* honesty */
+.hon{padding:80px 0;background:var(--paper)}
+.hon .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:stretch}
+.hon .big{position:relative;border-radius:8px;overflow:hidden;min-height:520px}
+.hon .big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hon .big .say{position:absolute;left:0;right:0;bottom:0;padding:70px 26px 24px;background:linear-gradient(#0000,#000d);color:#fff}
+.hon .big h2{color:#fff;margin:4px 0 0}
+.hon .side{display:flex;flex-direction:column;gap:20px}
+.hon .side img{border-radius:8px;aspect-ratio:1;object-fit:cover;width:100%}
+.svc{list-style:none;margin:0;padding:0;columns:1}
+.svc li{display:flex;gap:10px;align-items:baseline;padding:9px 0;border-bottom:1px solid #d7dadf;font-weight:600}
+.svc li::before{content:"";width:10px;height:10px;background:var(--blue);transform:rotate(45deg);flex:none}
+/* reviews as repair-order remarks */
+.rv{padding:76px 0;background:var(--blue);color:#fff;background-image:linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:46px 100%}
+.rv .kicker{color:#cdd9ff}
+.score{display:flex;gap:18px;align-items:center;margin:6px 0 26px}
+.score b{font:800 80px/1 'Saira Condensed'}
+.score span{color:#ffd54a;font-size:26px;letter-spacing:3px}
+.ro{background:var(--paper);color:var(--ink);border-radius:6px;padding:20px 26px 26px;box-shadow:0 20px 40px #0003;background-image:repeating-linear-gradient(#0000 0 39px,var(--line) 39px 40px);background-position:0 58px}
+.ro .hd{display:flex;justify-content:space-between;font:700 12px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:#6b7280;height:38px;border-bottom:2px solid var(--ink)}
+.ro .row{display:grid;grid-template-columns:170px 1fr;gap:14px;line-height:40px;font:400 21px/40px 'Kalam',cursive}
+.ro .row .w{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:600 12px/40px 'Public Sans';color:#6b7280;text-transform:uppercase;letter-spacing:.06em}
+.ro .row.top{font-size:25px;font-weight:700;color:var(--blue2)}
+.ro .src{font:500 13px 'Public Sans';color:#6b7280;margin-top:8px}
+/* visit */
+.visit{padding:80px 0 90px;background:var(--steel);color:#fff;background-image:linear-gradient(#ffffff08 2px,transparent 2px),repeating-linear-gradient(90deg,transparent 0 90px,#ffffff08 90px 92px);background-size:100% 46px,auto}
+.visit .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:center}
+.dogpic{position:relative}
+.dogpic img{border-radius:8px;border:10px solid #fff;transform:rotate(-2deg);box-shadow:0 20px 40px #0006}
+.dogpic .cap{position:absolute;left:-10px;bottom:24px;background:var(--red);color:#fff;font:800 20px 'Saira Condensed';text-transform:uppercase;padding:6px 14px;transform:rotate(-4deg)}
+.board{background:#0b0f1a;border:3px solid #3b4252;border-radius:8px;padding:22px 26px}
+.board h3{font:800 34px/1 'Saira Condensed';text-transform:uppercase;margin:0 0 12px}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;font-size:18px;margin-bottom:16px}
+.hrs dt{color:#9aa3b2}
+.hrs dd{margin:0;font-weight:600}
+.addr{font-size:19px;margin:6px 0 18px}
+.visit .btn.sec{background:transparent;color:#fff;border-color:#fff8}
+.mail{display:block;margin-top:16px;color:#9aa3b2;font-size:15px}
+.mapf{margin-top:22px;border:0;width:100%;height:240px;border-radius:8px;filter:grayscale(.3)}
+/* key tag CTA on phones */
+.keytag{display:none;position:fixed;right:14px;bottom:18px;z-index:45;text-decoration:none;background:var(--blue);color:#fff;padding:14px 18px 14px 30px;border-radius:30px 10px 10px 30px;font:800 20px 'Saira Condensed';text-transform:uppercase;box-shadow:0 10px 24px #0007}
+.keytag::before{content:"";position:absolute;left:11px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--paper)}
+@media (max-width:900px){
+ .hero .wrap,.diag .grid,.hon .grid,.visit .grid{grid-template-columns:1fr}
+ .tix{grid-template-columns:1fr}.tk.big{grid-row:auto}
+ .hon .big{min-height:420px}
+ .labels .wrap{grid-template-columns:1fr}
+ .labels a{border-right:1px solid #fff2;border-top:1px solid #fff2}
+}
+@media (max-width:760px){
+ .st-call,.stripe .lang.d{display:none}
+ .burger{display:block}
+ .brand{font-size:22px}
+ .hero{padding-top:30px}
+ .lead{font-size:17px}
+ .labels{display:none}
+ .tk.big .body{max-width:none}.tk.big img{position:static;width:60%;margin:16px auto -10px}
+ .syms{grid-template-columns:1fr}
+ .ro .row{grid-template-columns:1fr;gap:0;line-height:34px}
+ .ro .row .w{line-height:20px;padding-top:8px}
+ .keytag{display:block}
+ .score b{font-size:62px}
+}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<header class="stripe">
+ <div class="wrap">
+  <img class="badge" src="img/logo.png" width="50" height="50" alt="J&amp;I Automotive logo">
+  <a class="brand" href="#top">J&amp;I AUTOMOTIVE<small data-en="SERVICE &amp; REPAIR · PASADENA, TX" data-es="SERVICIO Y REPARACIÓN · PASADENA, TX">SERVICE &amp; REPAIR · PASADENA, TX</small></a>
+  <span class="sp"></span>
+  <div class="lang d" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div>
+  <a class="st-call" href="tel:+13463546944"><span data-en="Call" data-es="Llama">Call</span> <b>346-354-6944</b></a>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+ </div>
+</header>
+<nav class="drawer" aria-label="Menu">
+ <a href="#deals" data-en="This month's deals" data-es="Ofertas del mes">This month's deals</a>
+ <a href="#diag" data-en="What's my car doing?" data-es="¿Qué tiene mi carro?">What's my car doing?</a>
+ <a href="#reviews" data-en="Reviews" data-es="Reseñas">Reviews</a>
+ <a href="#visit" data-en="Hours &amp; directions" data-es="Horario y cómo llegar">Hours &amp; directions</a>
+ <a href="tel:+13463546944" data-en="Call 346-354-6944" data-es="Llama 346-354-6944">Call 346-354-6944</a>
+ <div class="lang" role="group" aria-label="Language" style="margin-top:16px;width:max-content"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="es" aria-pressed="false">Español</button></div>
+</nav>
+
+<main id="top">
+<section class="hero blocks">
+ <div class="wrap">
+  <div>
+   <div class="flag"><i></i><i></i><span data-en="Family owned since 2016" data-es="Negocio familiar desde 2016">Family owned since 2016</span></div>
+   <h1 class="disp">Built on <em>honesty.</em><br>Driven by pride.</h1>
+   <p class="lead" data-en="Oil changes, state inspections, brakes, A/C and suspension on Queens Rd in Pasadena. We tell you what's wrong in plain words, in English or Spanish." data-es="Cambios de aceite, inspecciones estatales, frenos, aire acondicionado y suspensión en Queens Rd, Pasadena. Te decimos qué tiene tu carro en palabras claras, en inglés o español.">Oil changes, state inspections, brakes, A/C and suspension on Queens Rd in Pasadena. We tell you what's wrong in plain words, in English or Spanish.</p>
+   <div class="btns">
+    <a class="btn pri" href="sms:+13464889037" data-en="💬 Text 346-488-9037" data-es="💬 Texto 346-488-9037">💬 Text 346-488-9037</a>
+    <a class="btn sec" href="#deals" data-en="See this month's deals" data-es="Ver ofertas del mes">See this month's deals</a>
+   </div>
+   <p class="under"><b>★ 4.6</b> <span data-en="from 129 Google reviews · Se habla español · Affirm &amp; Snap financing" data-es="de 129 reseñas en Google · We speak English · Financiamiento Affirm y Snap">from 129 Google reviews · Se habla español · Affirm &amp; Snap financing</span></p>
+  </div>
+  <div class="bay">
+   <img src="img/bays.jpg" width="752" height="1020" alt="Inside the J&amp;I Automotive shop: the lifts and bays">
+   <div class="door" aria-hidden="true"></div>
+   <div class="tag"><b>1017 Queens Rd</b> · Pasadena, TX 77502</div>
+  </div>
+ </div>
+</section>
+<div class="labels"><div class="wrap">
+ <a href="#deals"><span>01</span><strong data-en="Deals" data-es="Ofertas">Deals</strong><small data-en="Prices from our latest flyers" data-es="Precios de nuestros volantes">Prices from our latest flyers</small></a>
+ <a href="#diag"><span>02</span><strong data-en="What's it doing?" data-es="¿Qué tiene?">What's it doing?</strong><small data-en="Pick the problem, text us" data-es="Elige el problema y escríbenos">Pick the problem, text us</small></a>
+ <a href="#visit"><span>03</span><strong data-en="Visit" data-es="Visítanos">Visit</strong><small data-en="Hours, map, call" data-es="Horario, mapa, llamada">Hours, map, call</small></a>
+</div></div>
+
+<section class="deals" id="deals">
+ <div class="wrap">
+  <div class="kicker" data-en="This month at J&amp;I" data-es="Este mes en J&amp;I">This month at J&amp;I</div>
+  <h2 class="disp" data-en="Real prices. No surprises." data-es="Precios reales. Sin sorpresas.">Real prices. No surprises.</h2>
+  <p class="sub" data-en="Mention this ad at the counter. Offers can't be combined. Taxes and fees extra." data-es="Menciona este anuncio. No se combina con otras ofertas. Más impuestos y cargos.">Mention this ad at the counter. Offers can't be combined. Taxes and fees extra.</p>
+  <div class="tix">
+   <article class="tk big">
+    <div class="no">Ticket <b>#1</b> · <span data-en="most popular" data-es="el más pedido">most popular</span></div>
+    <div class="body">
+     <span class="chip" data-en="Rain or shine" data-es="Con lluvia o sol">Rain or shine</span>
+     <div class="price"><sup>$</sup>59.95</div>
+     <h3>Synthetic oil &amp; filter <span style="color:var(--blue)">+</span> state inspection</h3>
+     <p class="es">Aceite sintético y filtro e inspección estatal</p>
+     <p data-en="One stop, both done. Keep your car ready and your sticker current." data-es="Una parada, las dos cosas listas. Tu carro listo y tu inspección al día.">One stop, both done. Keep your car ready and your sticker current.</p>
+     <p class="fine" data-en="Up to 5 qts house-brand synthetic and a spin-on filter. Cartridge filters and extra oil cost more." data-es="Hasta 5 cuartos de aceite sintético de la casa y filtro de rosca. Filtros de cartucho y aceite extra tienen costo adicional.">Up to 5 qts house-brand synthetic and a spin-on filter. Cartridge filters and extra oil cost more.</p>
+    </div>
+    <img src="img/lift.jpg" width="900" height="1195" alt="SUV up on a lift at J&amp;I Automotive" loading="lazy">
+   </article>
+   <article class="tk">
+    <div class="no">Ticket <b>#2</b> · <span data-en="brakes" data-es="frenos">brakes</span></div>
+    <div class="price"><sup>$</sup>50 <span style="font-size:.45em">OFF</span></div>
+    <h3 data-en="Premium brake pads &amp; rotors" data-es="Balatas y discos de freno premium">Premium brake pads &amp; rotors</h3>
+    <p><b data-en="Lifetime warranty on brake pads." data-es="Garantía de por vida en balatas.">Lifetime warranty on brake pads.</b></p>
+    <p class="fine" data-en="Labor and rotors extra for warranty replacements." data-es="Mano de obra y discos adicionales en reemplazos por garantía.">Labor and rotors extra for warranty replacements.</p>
+   </article>
+   <article class="tk">
+    <div class="no">Ticket <b>#3</b> · <span data-en="suspension" data-es="suspensión">suspension</span></div>
+    <div class="price"><sup>$</sup>100 <span style="font-size:.45em">OFF</span></div>
+    <h3 data-en="Complete suspension repairs of $1,000+" data-es="Reparaciones completas de suspensión de $1,000 o más">Complete suspension repairs of $1,000+</h3>
+    <p><b data-en="24 month / 24,000 mile warranty." data-es="Garantía de 24 meses / 24,000 millas.">24 month / 24,000 mile warranty.</b></p>
+    <p class="fine" data-en="Worn shocks? Rough ride? Come in and we'll take a look." data-es="¿Amortiguadores gastados? Ven y lo revisamos.">Worn shocks? Rough ride? Come in and we'll take a look.</p>
+   </article>
+  </div>
+  <div class="fin"><span>💳 <b>Affirm &amp; Snap</b> <span data-en="financing for bigger repairs" data-es="financiamiento para reparaciones grandes">financing for bigger repairs</span></span><span>· <span data-en="Cards and tap-to-pay accepted" data-es="Aceptamos tarjetas y pago sin contacto">Cards and tap-to-pay accepted</span></span></div>
+ </div>
+</section>
+
+<section class="diag" id="diag">
+ <div class="wrap">
+  <div class="kicker" data-en="Not sure what's wrong?" data-es="¿No sabes qué tiene?">Not sure what's wrong?</div>
+  <h2 class="disp" data-en="What's your car doing?" data-es="¿Qué está haciendo tu carro?">What's your car doing?</h2>
+  <p data-en="Tap the closest one. We'll send it to the shop's text line, so you can explain it once." data-es="Toca la opción más parecida. Lo mandamos a la línea de texto del taller para que lo expliques una sola vez.">Tap the closest one. We'll send it to the shop's text line, so you can explain it once.</p>
+  <div class="grid">
+   <div class="syms" role="group" aria-label="Symptoms">
+    <button class="sym" type="button" data-k="brake"><i>🛑</i><span data-en="Squeals when I brake" data-es="Chillan los frenos">Squeals when I brake</span></button>
+    <button class="sym" type="button" data-k="light"><i>⚠️</i><span data-en="A warning light is on" data-es="Tengo una luz encendida">A warning light is on</span></button>
+    <button class="sym" type="button" data-k="ac"><i>🌡️</i><span data-en="A/C is blowing warm" data-es="El aire sale caliente">A/C is blowing warm</span></button>
+    <button class="sym" type="button" data-k="ride"><i>〰️</i><span data-en="Noise or rough ride" data-es="Ruido o manejo brusco">Noise or rough ride</span></button>
+    <button class="sym" type="button" data-k="oil" aria-pressed="true"><i>🛢️</i><span data-en="Oil change is due" data-es="Me toca cambio de aceite">Oil change is due</span></button>
+    <button class="sym" type="button" data-k="insp"><i>📋</i><span data-en="I need a state inspection" data-es="Necesito inspección estatal">I need a state inspection</span></button>
+   </div>
+   <div class="card" aria-live="polite"><div class="empty" data-en="← Pick what your car is doing" data-es="← Elige lo que hace tu carro">← Pick what your car is doing</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="hon">
+ <div class="wrap grid">
+  <div class="big">
+   <img src="img/building.jpg" width="1400" height="1391" alt="The J&amp;I Automotive building on Queens Rd" loading="lazy">
+   <div class="say">
+    <div class="kicker" style="color:#cdd9ff" data-en="What customers keep saying" data-es="Lo que dicen los clientes">What customers keep saying</div>
+    <h2 class="disp" data-en="They explain it before they fix it." data-es="Te lo explican antes de arreglarlo.">They explain it before they fix it.</h2>
+   </div>
+  </div>
+  <div class="side">
+   <img src="img/brake.jpg" width="900" height="900" alt="Checking brake pad thickness" loading="lazy">
+   <div>
+    <div class="kicker" data-en="Everyday work" data-es="Trabajo de todos los días">Everyday work</div>
+    <ul class="svc">
+     <li data-en="Oil changes" data-es="Cambios de aceite">Oil changes</li>
+     <li data-en="Texas state inspections" data-es="Inspecciones estatales de Texas">Texas state inspections</li>
+     <li data-en="Brake pads &amp; rotors" data-es="Balatas y discos">Brake pads &amp; rotors</li>
+     <li data-en="A/C repair" data-es="Reparación de aire acondicionado">A/C repair</li>
+     <li data-en="Check engine light diagnostics" data-es="Diagnóstico de luz de motor">Check engine light diagnostics</li>
+     <li data-en="Suspension, tune-ups, tire rotation &amp; balance" data-es="Suspensión, afinaciones, rotación y balanceo">Suspension, tune-ups, tire rotation &amp; balance</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="rv" id="reviews">
+ <div class="wrap">
+  <div class="kicker" data-en="Customer remarks" data-es="Comentarios de clientes">Customer remarks</div>
+  <div class="score"><b>4.6</b><div><span>★★★★★</span><br><span style="font-size:15px;letter-spacing:0;color:#fff" data-en="129 reviews on Google" data-es="129 reseñas en Google">129 reviews on Google</span></div></div>
+  <div class="ro">
+   <div class="hd"><span data-en="Repair order · remarks" data-es="Orden de reparación · comentarios">Repair order · remarks</span><span>J&amp;I</span></div>
+   <div class="row top"><span class="w">2024 Ram ProMaster</span><span>“He gave me a free consultation, diagnosed the problem at no charge, and explained clearly how to deal with it.”</span></div>
+   <div class="row"><span class="w">Maintenance</span><span>“Love how he didn't take advantage due to me knowing nothing about cars.”</span></div>
+   <div class="row"><span class="w">Tires</span><span>“…I was able to get maintenance and tires for very fair price.”</span></div>
+   <div class="row"><span class="w">Oil + inspection</span><span>“Had a great experience with getting an oil change + state inspection.”</span></div>
+   <div class="row"><span class="w">Repair</span><span>“Service is amazing. Quick. Reasonable prices. Works with you.”</span></div>
+   <div class="src" data-en="Quotes from Google reviews, word for word." data-es="Citas de reseñas de Google, palabra por palabra (en inglés).">Quotes from Google reviews, word for word.</div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap grid">
+  <div class="dogpic">
+   <img src="img/dog.jpg" width="800" height="1063" alt="One of the shop dogs at J&amp;I Automotive" loading="lazy">
+   <div class="cap" data-en="Say hi to the shop dog" data-es="Saluda al perro del taller">Say hi to the shop dog</div>
+  </div>
+  <div>
+   <div class="board">
+    <h3 data-en="Come by the shop" data-es="Ven al taller">Come by the shop</h3>
+    <p class="addr">1017 Queens Rd, Pasadena, TX 77502</p>
+    <dl class="hrs">
+     <dt data-en="Mon – Fri" data-es="Lun – Vie">Mon – Fri</dt><dd>8 AM – 6 PM</dd>
+     <dt data-en="Saturday" data-es="Sábado">Saturday</dt><dd>9 AM – 4 PM</dd>
+     <dt data-en="Sunday" data-es="Domingo">Sunday</dt><dd data-en="Closed" data-es="Cerrado">Closed</dd>
+    </dl>
+    <div class="btns">
+     <a class="btn pri" href="tel:+13463546944" data-en="📞 Call 346-354-6944" data-es="📞 Llama 346-354-6944">📞 Call 346-354-6944</a>
+     <a class="btn sec" href="sms:+13464889037" data-en="💬 Text 346-488-9037" data-es="💬 Texto 346-488-9037">💬 Text 346-488-9037</a>
+     <a class="btn sec" href="https://www.google.com/maps/dir/?api=1&amp;destination=J%26I+automotive+LLC+1017+Queens+Rd+Pasadena+TX+77502" target="_blank" rel="noopener" data-en="📍 Directions" data-es="📍 Cómo llegar">📍 Directions</a>
+    </div>
+    <a class="mail" href="mailto:jiautotech1@gmail.com">jiautotech1@gmail.com</a>
+   </div>
+   <iframe class="mapf" title="Map to J&amp;I Automotive" loading="lazy" src="https://www.google.com/maps?q=1017+Queens+Rd,+Pasadena,+TX+77502&amp;output=embed"></iframe>
+  </div>
+ </div>
+</section>
+</main>
+<a class="keytag" href="sms:+13464889037" data-en="Text us" data-es="Escríbenos">Text us</a>
+
+<script>
+const S={
+ brake:{en:['Brakes squealing','We check pad thickness, rotors and calipers, then tell you what actually needs replacing.','Ticket #2: $50 off premium brake pads & rotors, with a lifetime warranty on the pads.'],es:['Chillan los frenos','Revisamos el grosor de las balatas, los discos y los calipers, y te decimos qué hay que cambiar de verdad.','Ticket #2: $50 de descuento en balatas y discos premium, con garantía de por vida en las balatas.']},
+ light:{en:['Warning light on','We read the codes, find the cause, and explain it to you.',''],es:['Luz encendida','Leemos los códigos, buscamos la causa y te la explicamos.','']},
+ ac:{en:['A/C blowing warm','We check the system from top to bottom and walk you through what it needs.',''],es:['El aire sale caliente','Revisamos todo el sistema y te explicamos qué necesita.','']},
+ ride:{en:['Noise or rough ride','We look at shocks, struts and the front end and show you what we find.','Ticket #3: $100 off complete suspension repairs of $1,000+, 24 month / 24,000 mile warranty.'],es:['Ruido o manejo brusco','Revisamos amortiguadores, struts y la parte delantera, y te mostramos lo que encontramos.','Ticket #3: $100 de descuento en reparaciones de suspensión de $1,000 o más, garantía de 24 meses / 24,000 millas.']},
+ oil:{en:['Oil change due','Synthetic oil and a new spin-on filter, up to 5 quarts.','Ticket #1: $59.95 synthetic oil & filter + state inspection.'],es:['Cambio de aceite','Aceite sintético y filtro de rosca nuevo, hasta 5 cuartos.','Ticket #1: $59.95 aceite sintético y filtro + inspección estatal.']},
+ insp:{en:['State inspection','Texas state inspection, done right at the shop.','Ticket #1: $59.95 synthetic oil & filter + state inspection.'],es:['Inspección estatal','Inspección estatal de Texas, aquí mismo en el taller.','Ticket #1: $59.95 aceite sintético y filtro + inspección estatal.']}
+};
+const L={en:{check:'What we do first',car:'Your car (year, make, model)',ph:'e.g. 2016 Honda Accord',send:'💬 Text this to J&I',hi:'Hi J&I, I found you online.',my:'My car',prob:'Problem'},es:{check:'Lo primero que hacemos',car:'Tu carro (año, marca, modelo)',ph:'ej. 2016 Honda Accord',send:'💬 Mandar esto a J&I',hi:'Hola J&I, los encontré en internet.',my:'Mi carro',prob:'Problema'}};
+let lang='en',cur='oil';
+const card=document.querySelector('.card');
+function draw(){
+ if(!cur){card.innerHTML='<div class="empty">'+(lang=='en'?'← Pick what your car is doing':'← Elige lo que hace tu carro')+'</div>';return}
+ const [t,what,deal]=S[cur][lang],l=L[lang];
+ const v=(document.getElementById('car')||{}).value||'';
+ card.innerHTML='<h3>'+t+'</h3><div class="kicker">'+l.check+'</div><p>'+what+'</p>'+(deal?'<div class="deal">'+deal+'</div>':'')+'<label for="car">'+l.car+'</label><input id="car" autocomplete="off" placeholder="'+l.ph+'"><a class="btn pri send" id="send" href="#">'+l.send+'</a>';
+ const inp=document.getElementById('car');inp.value=v;
+ const upd=()=>{const body=l.hi+' '+l.prob+': '+t+'. '+l.my+': '+(inp.value.trim()||'-')+'.';document.getElementById('send').href='sms:+13464889037?&body='+encodeURIComponent(body)};
+ inp.addEventListener('input',upd);upd();
+}
+document.querySelectorAll('.sym').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.sym').forEach(x=>x.setAttribute('aria-pressed',x===b));cur=b.dataset.k;draw()}));
+function setLang(x){lang=x;document.documentElement.lang=x;
+ document.querySelectorAll('[data-en]').forEach(e=>{e.innerHTML=e.dataset[x]});
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===x));draw()}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+const bg=document.querySelector('.burger'),dr=document.querySelector('.drawer');
+draw();
+bg.addEventListener('click',()=>{const o=dr.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.textContent=o?'✕':'☰'});
+dr.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{dr.classList.remove('open');bg.textContent='☰';bg.setAttribute('aria-expanded',false)}));
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/jiautomotive-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
